@@ -155,7 +155,7 @@ h1 span{color:var(--green);white-space:nowrap}
 .collab{background:var(--deep);color:#f1f7ef}
 .collab .eyebrow{color:#a9e08f}
 .collab h2{color:#fff}
-.collab-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.collab-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
 .collab-card{background:#27493d;border-radius:22px;padding:28px 26px}
 .collab-card b{display:block;font-family:var(--display);font-size:32px;color:#fff;line-height:1.1}
 .collab-card p{margin:12px 0 0;color:#c9dccd;font-size:16px}
@@ -185,6 +185,7 @@ dialog img{max-height:80vh;max-width:85vw;display:block}
 dialog .note-cn{position:absolute;left:18px;top:12px;font-size:13px;color:var(--muted)}
 dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font-size:28px;cursor:pointer;line-height:1}
 
+@media(max-width:1100px){.collab-cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
   .hero,.intro .wrap,.course-layout{grid-template-columns:1fr;gap:36px}
   .hero-art{width:70%;margin:auto}
@@ -349,6 +350,7 @@ body{line-height:1.8}
     <div class="collab-card"><b>WAICY</b><p>世界青少年人工智能竞赛</p></div>
     <div class="collab-card"><b>AIAF</b><p>美国亚特兰大 AI 广告节</p></div>
     <div class="collab-card"><b>小红书官方</b><p>未来薯地计划</p></div>
+    <div class="collab-card"><b>YAI</b><p>新加坡青少年 AI 黑客松 · 社区合作伙伴</p></div>
   </div>
   <div class="collab-future"><strong>未来合作形式</strong><p>亲子 AI 工作坊 · 学校与社区共创 · 家庭学习内容 · 青少年作品展示</p></div>
 </div></section>
@@ -385,7 +387,7 @@ document.querySelectorAll('[data-image]').forEach(b=>b.addEventListener('click',
 d.querySelector('button').onclick=()=>d.close();
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
 </script>
-<script id="public-calendar" type="application/json">[{"name":"WAICY 世界青少年人工智能竞赛","type":"比赛","place":"全球线上","start":"2026-12-04","end":"2026-12-06","audience":"6–18岁学生","deadline":"2026-11-30","verified":true,"url":"https://www.waicy.org/2026-submission/"},{"name":"小小创客 · Scratch 捕蝶大冒险","type":"活动","place":"广州","start":"2026-11-21","end":null,"audience":"儿童（具体年龄待核实）","deadline":"2026-11-20","verified":true,"url":"https://action.gzlib.org.cn/action/mb/weixin.do?cmd=listNewAction&mid="},{"name":"北科童行 · 周末科学探索","type":"活动","place":"北京","start":"2026-11-21","end":"2026-11-22","audience":"3–8岁儿童（系列定位）","deadline":null,"verified":false,"url":"https://bjsc.net.cn/bjsc/kxkt/kxktbktx/kxktbktxtxyg/202611/t20261114_199693.html"},{"name":"时空归航 · 科技馆沉浸式科幻秀","type":"活动","place":"深圳","start":"2026-11-21","end":"2026-11-22","audience":"青少年","deadline":null,"verified":false,"url":"https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzdt/content/post_13049472.html"},{"name":"上海美术馆 · 机器人小小导览员","type":"活动","place":"上海","start":"2026-11-21","end":null,"audience":"中小学生","deadline":null,"verified":false,"url":"https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizenst0889879.shtml"}]</script>
+<script id="public-calendar" type="application/json">[{"name":"YAI Singapore 青少年 AI 黑客松（新加坡 Demo Weekend）","type":"比赛","place":"全球线上","start":"2027-01-31","end":null,"audience":"7–24岁全日制学生；在家或学校完成作品，决赛在新加坡","deadline":"2027-01-02","verified":true,"url":"https://yai.sg/register"},{"name":"WAICY 世界青少年人工智能竞赛","type":"比赛","place":"全球线上","start":"2026-12-04","end":"2026-12-06","audience":"6–18岁学生","deadline":"2026-11-30","verified":true,"url":"https://www.waicy.org/2026-submission/"},{"name":"小小创客 · Scratch 捕蝶大冒险","type":"活动","place":"广州","start":"2026-11-21","end":null,"audience":"儿童（具体年龄待核实）","deadline":"2026-11-20","verified":true,"url":"https://action.gzlib.org.cn/action/mb/weixin.do?cmd=listNewAction&mid="},{"name":"北科童行 · 周末科学探索","type":"活动","place":"北京","start":"2026-11-21","end":"2026-11-22","audience":"3–8岁儿童（系列定位）","deadline":null,"verified":false,"url":"https://bjsc.net.cn/bjsc/kxkt/kxktbktx/kxktbktxtxyg/202611/t20261114_199693.html"},{"name":"时空归航 · 科技馆沉浸式科幻秀","type":"活动","place":"深圳","start":"2026-11-21","end":"2026-11-22","audience":"青少年","deadline":null,"verified":false,"url":"https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzdt/content/post_13049472.html"},{"name":"上海美术馆 · 机器人小小导览员","type":"活动","place":"上海","start":"2026-11-21","end":null,"audience":"中小学生","deadline":null,"verified":false,"url":"https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizenst0889879.shtml"}]</script>
 <script>
 (()=>{
 const $=id=>document.getElementById(id), rows=JSON.parse($('public-calendar').textContent),day=86400000;

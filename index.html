@@ -155,7 +155,7 @@ h1 span{color:var(--green);white-space:nowrap}
 .collab{background:var(--deep);color:#f1f7ef}
 .collab .eyebrow{color:#a9e08f}
 .collab h2{color:#fff}
-.collab-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.collab-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
 .collab-card{background:#27493d;border-radius:22px;padding:28px 26px}
 .collab-card b{display:block;font-family:var(--display);font-size:32px;color:#fff;line-height:1.1}
 .collab-card p{margin:12px 0 0;color:#c9dccd;font-size:16px}
@@ -185,6 +185,7 @@ dialog img{max-height:80vh;max-width:85vw;display:block}
 dialog .note-cn{position:absolute;left:18px;top:12px;font-size:13px;color:var(--muted)}
 dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font-size:28px;cursor:pointer;line-height:1}
 
+@media(max-width:1100px){.collab-cards{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
   .hero,.intro .wrap,.course-layout{grid-template-columns:1fr;gap:36px}
   .hero-art{width:70%;margin:auto}
@@ -345,6 +346,7 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
     <div class="collab-card"><b>WAICY</b><p>World Artificial Intelligence Competition for Youth</p></div>
     <div class="collab-card"><b>AIAF</b><p>AI Advertising Festival, Atlanta, USA</p></div>
     <div class="collab-card"><b>RedNote</b><p>Xiaohongshu official “Future Shudi” program</p></div>
+    <div class="collab-card"><b>YAI</b><p>Community partner of YAI Singapore, a youth AI hackathon for ages 7–24</p></div>
   </div>
   <div class="collab-future"><strong>Ways to work with us</strong><p>Family AI workshops · School &amp; community co-creation · Family learning content · Youth project showcases</p></div>
 </div></section>
@@ -381,7 +383,7 @@ document.querySelectorAll('[data-image]').forEach(b=>b.addEventListener('click',
 d.querySelector('button').onclick=()=>d.close();
 d.addEventListener('click',e=>{if(e.target===d)d.close()});
 </script>
-<script id="public-calendar" type="application/json">[{"name":"WAICY: World AI Competition for Youth","type":"比赛","place":"全球线上","start":"2026-12-04","end":"2026-12-06","audience":"Students aged 6–18","deadline":"2026-11-30","verified":true,"url":"https://www.waicy.org/2026-submission/"},{"name":"Little Makers: Scratch Butterfly Adventure (Guangzhou Library)","type":"活动","place":"广州","start":"2026-11-21","end":null,"audience":"Children (age range TBC)","deadline":"2026-11-20","verified":true,"url":"https://action.gzlib.org.cn/action/mb/weixin.do?cmd=listNewAction&mid="},{"name":"Beijing Science Center: Weekend Science Exploration","type":"活动","place":"北京","start":"2026-11-21","end":"2026-11-22","audience":"Ages 3–8 (series)","deadline":null,"verified":false,"url":"https://bjsc.net.cn/bjsc/kxkt/kxktbktx/kxktbktxtxyg/202611/t20261114_199693.html"},{"name":"“Homeward Through Time”: Immersive Sci-Fi Show at the Science Museum","type":"活动","place":"深圳","start":"2026-11-21","end":"2026-11-22","audience":"Teens","deadline":null,"verified":false,"url":"https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzdt/content/post_13049472.html"},{"name":"Shanghai Art Museum: Little Robot Tour Guides","type":"活动","place":"上海","start":"2026-11-21","end":null,"audience":"Primary & secondary students","deadline":null,"verified":false,"url":"https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizenst0889879.shtml"}]</script>
+<script id="public-calendar" type="application/json">[{"name":"YAI Singapore: Youth AI Hackathon (Demo Weekend)","type":"比赛","place":"全球线上","start":"2027-01-31","end":null,"audience":"Full-time students aged 7–24; build at home or school, demo in Singapore","deadline":"2027-01-02","verified":true,"url":"https://yai.sg/register"},{"name":"WAICY: World AI Competition for Youth","type":"比赛","place":"全球线上","start":"2026-12-04","end":"2026-12-06","audience":"Students aged 6–18","deadline":"2026-11-30","verified":true,"url":"https://www.waicy.org/2026-submission/"},{"name":"Little Makers: Scratch Butterfly Adventure (Guangzhou Library)","type":"活动","place":"广州","start":"2026-11-21","end":null,"audience":"Children (age range TBC)","deadline":"2026-11-20","verified":true,"url":"https://action.gzlib.org.cn/action/mb/weixin.do?cmd=listNewAction&mid="},{"name":"Beijing Science Center: Weekend Science Exploration","type":"活动","place":"北京","start":"2026-11-21","end":"2026-11-22","audience":"Ages 3–8 (series)","deadline":null,"verified":false,"url":"https://bjsc.net.cn/bjsc/kxkt/kxktbktx/kxktbktxtxyg/202611/t20261114_199693.html"},{"name":"“Homeward Through Time”: Immersive Sci-Fi Show at the Science Museum","type":"活动","place":"深圳","start":"2026-11-21","end":"2026-11-22","audience":"Teens","deadline":null,"verified":false,"url":"https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzdt/content/post_13049472.html"},{"name":"Shanghai Art Museum: Little Robot Tour Guides","type":"活动","place":"上海","start":"2026-11-21","end":null,"audience":"Primary & secondary students","deadline":null,"verified":false,"url":"https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizenst0889879.shtml"}]</script>
 <script>
 (()=>{
 const $=id=>document.getElementById(id), rows=JSON.parse($('public-calendar').textContent),day=86400000;
