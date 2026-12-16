@@ -209,6 +209,25 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
   .cal{padding:2px 18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* YAI spotlight */
+.yai-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:7px 14px;border-radius:var(--pill);background:#fff6d8;border:2px solid #f3d77a;color:var(--deep);font-weight:600;font-size:14px}
+.yai-badge:hover{border-color:var(--green);color:var(--green-d)}
+.yai-badge i{font-style:normal;background:var(--green);color:#fff;border-radius:var(--pill);padding:2px 9px;font-size:12px;letter-spacing:.06em}
+.yai{background:var(--deep);color:#f1f7ef}
+.yai .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.yai .eyebrow{color:#a9e08f}
+.yai h2{color:#fff;margin:0}
+.yai h2 small{display:block;font-size:.5em;color:#a9e08f;margin-top:10px;font-weight:600}
+.yai p{color:#c9dccd;font-size:17px;margin:18px 0 0}
+.yai .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.yai .btn.ghost{background:transparent;border-color:#4d7a68;color:#fff}
+.yai .btn.ghost:hover{border-color:#a9e08f}
+.yai-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
+.yai-facts li{background:#27493d;border-radius:18px;padding:18px 20px}
+.yai-facts b{display:block;font-family:var(--display);font-size:22px;color:#fff;line-height:1.15}
+.yai-facts span{display:block;margin-top:4px;color:#c9dccd;font-size:14px}
+@media(max-width:900px){.yai .wrap{grid-template-columns:1fr;gap:32px}}
 </style>
 </head>
 <body>
@@ -216,7 +235,7 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
   <div class="nav">
     <a class="brand" href="#top"><img src="logo.jpg" alt="Family Build logo">Family Build</a>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a><a href="#learn">Curriculum</a><a href="#works">Our Work</a><a href="#cooperation">Partners</a>
+      <a href="#about">About</a><a href="#learn">Curriculum</a><a href="#works">Our Work</a><a href="#yai">YAI Singapore</a><a href="#cooperation">Partners</a>
       <a class="lang" href="zh.html" lang="zh-CN">中文</a>
       <a class="cta" href="#contact">Get in touch</a>
     </nav>
@@ -226,6 +245,7 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
 <main id="top">
 <section class="wrap hero">
   <div>
+    <a class="yai-badge" href="#yai"><i>NEW</i>Community Partner of YAI Singapore 2026/27 →</a>
     <span class="eyebrow">Learn · Think · Build · Grow</span>
     <h1>China’s first <span>AI-native</span> family community</h1>
     <p class="slogan">Our children will grow up in a world where AI is everywhere. So what should we be <em>preparing them for?</em></p>
@@ -237,6 +257,24 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
   </div>
   <div class="hero-art"><img src="logo.jpg" alt="Family Build logo: a house, a sprout and a star"><span class="note">Learn together, build together, grow together</span></div>
 </section>
+
+<section class="yai" id="yai"><div class="wrap">
+  <div>
+    <span class="eyebrow">Partnership · 2026/27 season</span>
+    <h2>Family Build × YAI Singapore<small>Proud Community Partner of YAI Singapore</small></h2>
+    <p>YAI Singapore is a youth AI hackathon run by YCESS, the Youth and Children Education Society (Singapore). As its community partner, we bring the hackathon to families in China and support young builders with Chinese-language guidance along the way.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">Register through Family Build ↗</a>
+      <a class="btn ghost" href="https://yai.sg" target="_blank" rel="noopener">About YAI Singapore ↗</a>
+    </div>
+  </div>
+  <ul class="yai-facts">
+    <li><b>Ages 7–24</b><span>Full-time students, teams of up to 4</span></li>
+    <li><b>Fully online</b><span>Finalists can present online. In English</span></li>
+    <li><b>Jan 2, 2027</b><span>Registration closes (23:59 Singapore time)</span></li>
+    <li><b>Jan 31, 2027</b><span>Finals Day. Projects due Jan 9</span></li>
+  </ul>
+</div></section>
 
 <section class="intro" id="about"><div class="wrap">
   <div><span class="eyebrow">Why Family Build</span><h2>Starting from parents’ real questions</h2></div>
@@ -344,10 +382,10 @@ dialog button{position:absolute;right:10px;top:6px;background:none;border:0;font
   <span class="eyebrow">Partners &amp; collaborations</span>
   <h2>Our partners</h2>
   <div class="collab-cards">
+    <div class="collab-card"><b>YAI</b><p>Community partner of YAI Singapore, a youth AI hackathon for ages 7–24</p><a class="collab-link" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">Register now ↗</a></div>
     <div class="collab-card"><b>WAICY</b><p>World Artificial Intelligence Competition for Youth</p></div>
     <div class="collab-card"><b>AIAF</b><p>AI Advertising Festival, Atlanta, USA</p></div>
     <div class="collab-card"><b>RedNote</b><p>Xiaohongshu official “Future Shudi” program</p></div>
-    <div class="collab-card"><b>YAI</b><p>Community partner of YAI Singapore, a youth AI hackathon for ages 7–24</p><a class="collab-link" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">Register now ↗</a></div>
   </div>
   <div class="collab-future"><strong>Ways to work with us</strong><p>Family AI workshops · School &amp; community co-creation · Family learning content · Youth project showcases</p></div>
 </div></section>

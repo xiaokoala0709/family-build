@@ -224,6 +224,25 @@ body{line-height:1.8}
 .qr{width:168px}.qr img{width:140px;height:140px}
 .week-controls strong{font-weight:600}
 @media(max-width:640px){.qr{width:140px}.qr img{width:114px;height:114px}}
+
+/* YAI spotlight */
+.yai-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:7px 14px;border-radius:var(--pill);background:#fff6d8;border:2px solid #f3d77a;color:var(--deep);font-weight:600;font-size:14px}
+.yai-badge:hover{border-color:var(--green);color:var(--green-d)}
+.yai-badge i{font-style:normal;background:var(--green);color:#fff;border-radius:var(--pill);padding:2px 9px;font-size:12px;letter-spacing:.06em}
+.yai{background:var(--deep);color:#f1f7ef}
+.yai .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.yai .eyebrow{color:#a9e08f}
+.yai h2{color:#fff;margin:0}
+.yai h2 small{display:block;font-size:.5em;color:#a9e08f;margin-top:10px;font-weight:600}
+.yai p{color:#c9dccd;font-size:17px;margin:18px 0 0}
+.yai .actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.yai .btn.ghost{background:transparent;border-color:#4d7a68;color:#fff}
+.yai .btn.ghost:hover{border-color:#a9e08f}
+.yai-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
+.yai-facts li{background:#27493d;border-radius:18px;padding:18px 20px}
+.yai-facts b{display:block;font-family:var(--display);font-size:22px;color:#fff;line-height:1.15}
+.yai-facts span{display:block;margin-top:4px;color:#c9dccd;font-size:14px}
+@media(max-width:900px){.yai .wrap{grid-template-columns:1fr;gap:32px}}
 </style>
 </head>
 <body>
@@ -231,7 +250,7 @@ body{line-height:1.8}
   <div class="nav">
     <a class="brand" href="#top"><img src="logo.jpg" alt="Family Build Logo">Family Build</a>
     <nav aria-label="主导航">
-      <a href="#about">关于我们</a><a href="#learn">知识体系</a><a href="#works">内容作品</a><a href="#calendar">活动日历</a><a href="#cooperation">外部合作</a>
+      <a href="#about">关于我们</a><a href="#learn">知识体系</a><a href="#works">内容作品</a><a href="#calendar">活动日历</a><a href="#yai">YAI 合作</a><a href="#cooperation">外部合作</a>
       <a class="lang" href="./" lang="en">EN</a>
       <a class="cta" href="#contact">联系我们</a>
     </nav>
@@ -241,6 +260,7 @@ body{line-height:1.8}
 <main id="top">
 <section class="wrap hero">
   <div>
+    <a class="yai-badge" href="#yai"><i>NEW</i>YAI Singapore 2026/27 社区合作伙伴 →</a>
     <span class="eyebrow">Learn · Think · Build · Grow</span>
     <h1>中国第一代<br><span>AI Native</span> 家庭社区</h1>
     <p class="slogan">如果孩子会在一个 AI 无处不在的世界里长大，我们现在到底应该为他们<em>准备什么？</em></p>
@@ -252,6 +272,24 @@ body{line-height:1.8}
   </div>
   <div class="hero-art"><img src="logo.jpg" alt="Family Build，房子、嫩芽与星星组成的温暖家庭标志"><span class="note">一起学，一起做，一起长大</span></div>
 </section>
+
+<section class="yai" id="yai"><div class="wrap">
+  <div>
+    <span class="eyebrow">重磅合作 · 2026/27 赛季</span>
+    <h2>Family Build × YAI Singapore<small>YAI Singapore 社区合作伙伴</small></h2>
+    <p>YAI Singapore 是由新加坡青少年与儿童教育协会（YCESS）主办的青少年 AI 黑客松。作为社区合作伙伴，Family Build 把这项国际赛事带给国内家庭，并用中文帮助孩子们一路完成参赛。</p>
+    <div class="actions">
+      <a class="btn primary" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">通过 Family Build 报名 ↗</a>
+      <a class="btn ghost" href="https://yai.sg" target="_blank" rel="noopener">了解 YAI Singapore ↗</a>
+    </div>
+  </div>
+  <ul class="yai-facts">
+    <li><b>7–24 岁</b><span>全日制学生，每队最多 4 人</span></li>
+    <li><b>全程线上</b><span>入围决赛可线上答辩，英文比赛</span></li>
+    <li><b>2027.1.2</b><span>报名截止（新加坡时间 23:59）</span></li>
+    <li><b>2027.1.31</b><span>决赛日，作品 1 月 9 日截止提交</span></li>
+  </ul>
+</div></section>
 
 <section class="intro" id="about"><div class="wrap">
   <div><span class="eyebrow">为什么做 Family Build</span><h2>从家长的真实问题出发，为家庭找到自己的节奏</h2></div>
@@ -348,10 +386,10 @@ body{line-height:1.8}
   <span class="eyebrow">外部合作</span>
   <h2>我们的合作伙伴</h2>
   <div class="collab-cards">
+    <div class="collab-card"><b>YAI</b><p>新加坡青少年 AI 黑客松 · 社区合作伙伴</p><a class="collab-link" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">通过 Family Build 报名 ↗</a></div>
     <div class="collab-card"><b>WAICY</b><p>世界青少年人工智能竞赛</p></div>
     <div class="collab-card"><b>AIAF</b><p>美国亚特兰大 AI 广告节</p></div>
     <div class="collab-card"><b>小红书官方</b><p>未来薯地计划</p></div>
-    <div class="collab-card"><b>YAI</b><p>新加坡青少年 AI 黑客松 · 社区合作伙伴</p><a class="collab-link" href="https://yai.sg/p/family-build" target="_blank" rel="noopener">通过 Family Build 报名 ↗</a></div>
   </div>
   <div class="collab-future"><strong>未来合作形式</strong><p>亲子 AI 工作坊 · 学校与社区共创 · 家庭学习内容 · 青少年作品展示</p></div>
 </div></section>
